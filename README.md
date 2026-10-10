@@ -1,7 +1,7 @@
 # VideopacHorse_Web
 
 Web-frontend (WASM) van de VideopacHorse G7000-emulator.
-LIVE-doel: **https://horsecloud55.ddns.net/videopac/**
+LIVE-doel: **https://icthorsecloud.nl/videopac/**
 
 - Engine: zusterrepo [VideopacHorse_Core](https://github.com/cpaglebbeek/VideopacHorse_Core) — `make wasm` levert `g7000.{js,wasm}`
 - UI: statische single-page app (`web/`) — canvas + WebAudio + toetsenbord/gamepad

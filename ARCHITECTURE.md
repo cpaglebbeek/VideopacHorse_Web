@@ -147,7 +147,7 @@ Beperkingen (bewust, gedocumenteerd): STUN-only (geen TURN — corporate NAT kan
 
 Dezelfde 6-tekens sessiecode als 🎭 Samen spelen; een telefoon (`VideopacHorse_Joystick`)
 joint als **controller** en levert 5 bits per speler. Geen WebRTC, geen media — alleen HTTP
-POST/JSON op `https://horsecloud55.ddns.net/videopac/api/`.
+POST/JSON op `https://icthorsecloud.nl/videopac/api/`.
 
 | Endpoint | Verzoek | Antwoord | Fouten |
 |---|---|---|---|
