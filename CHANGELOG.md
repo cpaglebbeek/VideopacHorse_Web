@@ -27,3 +27,7 @@ sessie-verslagen in `Meta_VideopacHorse/prompts/`.
 Tussenliggende commits (bugfixes vóór een bump, doc-updates, deploys) staan in de git-historie
 zelf: `git log --oneline`. Dit bestand bevat alleen de momenten waarop de hele familie
 mee-bumpte, want dat is wat "een versie" hier betekent.
+
+## Hosting (geen release, lock-step-versie ongewijzigd)
+
+- **2026-11-05** — Videopac staat nu op **https://icthorsegaming.nl/games/videopac/** (HorseGaming D-HG-24), zelfde webroot `/var/www/videopac`. `icthorsecloud.nl/videopac/*` → 301 daarheen; **`icthorsecloud.nl/videopac/api` blijft** (vaste standaard in VideopacHorse_Joystick). Bron van de snippet: `infra/nginx/videopac-locations.conf` (kopie van `/etc/nginx/snippets/`).
